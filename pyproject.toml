@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smsrec"
+version = "1.0.0"
+description = "Official Python SDK for the SMSREC API: virtual phone numbers for SMS verification, live prices, OTP codes and automatic refunds"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "BuildTM LLC", email = "support@smsrec.com" }]
+maintainers = [{ name = "BuildTM LLC (SMSREC)", email = "support@smsrec.com" }]
+keywords = [
+  "sms verification", "virtual number", "phone number", "otp", "receive sms",
+  "sms activation", "temporary number", "2fa", "smsrec", "sdk",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Communications :: Telephony",
+  "Topic :: Internet :: WWW/HTTP",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://smsrec.com/?utm_source=pypi&utm_medium=sdk&utm_campaign=smsrec_python"
+Documentation = "https://smsrec.com/api/?utm_source=pypi&utm_medium=sdk&utm_campaign=smsrec_python"
+Prices = "https://smsrec.com/prices/?utm_source=pypi&utm_medium=sdk&utm_campaign=smsrec_python"
+Repository = "https://github.com/blureshot/smsrec-python"
+Issues = "https://github.com/blureshot/smsrec-python/issues"
+Changelog = "https://github.com/blureshot/smsrec-python/releases"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+smsrec = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
